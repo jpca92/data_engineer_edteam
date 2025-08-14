@@ -1,0 +1,5 @@
+yfinance
+pandas
+prefect
+mysql-connector-python
+sqlalchemy
